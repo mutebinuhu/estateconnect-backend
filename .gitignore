@@ -1,0 +1,44 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Composer dependencies
+/vendor/
+vendor
+# Logs
+*.log
+/logs/
+
+# Temporary files and cache
+/tmp/
+/cache/
+*.tmp
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# PHPUnit
+.phpunit.result.cache
+.phpunit.cache/
+/coverage/
+
+# Database backups
+*.sql.gz
+*.dump
+/backups/
+
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
